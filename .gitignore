@@ -1,0 +1,17 @@
+*
+!*/
+!*.py
+!*.ipynb
+!.gitignore
+
+# Re-ignore unwanted ROOT-LEVEL directories only
+/adata/
+/聚类/
+/5140/
+/data_collection/
+/feature_selection/
+/FinData/
+/models/
+/strategy/
+/visual/
+/.codebuddy/
